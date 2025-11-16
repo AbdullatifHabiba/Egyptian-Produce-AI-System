@@ -1,0 +1,516 @@
+# 🇪🇬 Egyptian Produce AI System - GitIgnore
+# Generated for CrewAI + Python + ML project
+
+# ================================================================
+# 🔐 SECRETS & ENVIRONMENT VARIABLES
+# ================================================================
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+*.env
+.envrc
+
+# API Keys and sensitive configuration
+*api_key*
+*secret*
+*token*
+credentials.json
+service-account*.json
+
+# ================================================================
+# 🐍 PYTHON
+# ================================================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+#  before PyInstaller builds the exe, so as to inject date/other infos into it.
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+#   According to pypa/pipenv#598, it is recommended to include Pipfile.lock in version control.
+#   However, in case of collaboration, if having platform-specific dependencies or dependencies
+#   having no cross-platform support, pipenv may install dependencies that don't work, or not
+#   install all needed dependencies.
+#Pipfile.lock
+
+# PEP 582; used by e.g. github.com/David-OConnor/pyflow
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# ================================================================
+# 🌐 VIRTUAL ENVIRONMENTS
+# ================================================================
+venv/
+.venv/
+env/
+.env/
+ENV/
+env.bak/
+venv.bak/
+.virtualenv/
+pyvenv.cfg
+
+# Conda environments
+.conda/
+conda-meta/
+environment.yml
+
+# UV (Rust-based package manager)
+uv.lock
+.uvenv/
+
+# ================================================================
+# 🤖 CREWAI & LLM SPECIFIC
+# ================================================================
+
+# CrewAI cache and temporary files
+.crewai/
+crewai_cache/
+crew_logs/
+*.crewai
+
+# LangChain cache
+.langchain/
+langchain_cache/
+
+# LLM model files (if downloaded locally)
+models/
+*.bin
+*.safetensors
+*.ggml
+*.gguf
+*.pt
+*.pth
+
+# Embeddings cache
+embeddings_cache/
+.embeddings/
+
+# Agent conversation logs
+agent_logs/
+conversation_history/
+*.conversation
+
+# ================================================================
+# 📊 DATA & DATABASES
+# ================================================================
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Data files
+data/raw/*.json
+data/raw/*.csv
+data/raw/*.xml
+data/processed/*.csv
+data/processed/*.json
+data/processed/*.parquet
+data/predictions/*.json
+data/predictions/*.csv
+data/historical/*.db
+data/results/*.pdf
+data/results/*.xlsx
+
+# Keep directory structure but ignore data files
+data/*/
+!data/*/.gitkeep
+
+# Backup files
+*.backup
+*.bak
+*.tmp
+
+# Large datasets
+datasets/
+*.gz
+*.zip
+*.tar
+*.7z
+
+# ================================================================
+# 🕷️ WEB SCRAPING
+# ================================================================
+
+# Browser data from Playwright
+.playwright/
+playwright-report/
+test-results/
+/test-results/
+
+# Selenium WebDriver
+webdriver/
+chromedriver*
+geckodriver*
+msedgedriver*
+operadriver*
+
+# Screenshots from scraping
+screenshots/
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# HTML dumps
+*.html
+scraped_pages/
+
+# Cookies and session files
+cookies.txt
+session.json
+
+# ================================================================
+# 📈 MACHINE LEARNING
+# ================================================================
+
+# Model files
+*.model
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.onnx
+
+# Training checkpoints
+checkpoints/
+runs/
+logs/
+wandb/
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Tensorboard
+events.out.tfevents.*
+
+# Jupyter notebooks (uncomment if you don't want to track them)
+# *.ipynb
+
+# ================================================================
+# 🔧 DEVELOPMENT TOOLS
+# ================================================================
+
+# IDE - VSCode
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# IDE - PyCharm
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# IDE - Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# IDE - Vim
+*.swp
+*.swo
+*~
+
+# IDE - Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# ================================================================
+# 🖥️ OPERATING SYSTEM
+# ================================================================
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ================================================================
+# 📦 PACKAGE MANAGERS
+# ================================================================
+
+# npm (if using Node.js tools)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Poetry
+poetry.lock
+
+# Pipenv
+Pipfile.lock
+
+# ================================================================
+# 🚀 DEPLOYMENT & CI/CD
+# ================================================================
+
+# Docker
+.dockerignore
+Dockerfile.prod
+docker-compose.override.yml
+.docker/
+
+# Kubernetes
+*.k8s.yaml
+kustomization.yaml
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# GitHub Actions (keep workflow files but ignore artifacts)
+# .github/workflows/  # Uncomment to ignore workflows too
+
+# Logs
+*.log
+logs/
+log/
+
+# ================================================================
+# 🧪 TESTING
+# ================================================================
+
+# Test outputs
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+test_reports/
+test_outputs/
+
+# Performance testing
+.benchmarks/
+
+# ================================================================
+# 📝 DOCUMENTATION
+# ================================================================
+
+# Sphinx build
+docs/_build/
+docs/build/
+
+# MkDocs
+site/
+
+# ================================================================
+# 🔄 TEMPORARY FILES
+# ================================================================
+
+# Generic temporary files
+temp/
+tmp/
+cache/
+.cache/
+.temp/
+
+# Editor backup files
+*~
+*.bak
+*.tmp
+.#*
+
+# OS generated files
+.DS_Store?
+.Spotlight-V100
+.Trashes
+Icon?
+ehthumbs.db
+Thumbs.db
+
+# ================================================================
+# 📋 PROJECT SPECIFIC
+# ================================================================
+
+# Egyptian Produce AI specific ignores
+oboor_market_cache/
+price_history_backup/
+agent_memory_*.json
+scraping_sessions/
+market_analysis_temp/
+
+# Configuration overrides (keep templates)
+config/local_settings.py
+config/production_settings.py
+
+# Export files
+exports/
+reports/
+*.xlsx
+*.pdf
+
+# ================================================================
+# 📚 KEEP THESE FILES (explicitly not ignored)
+# ================================================================
+!.env.template
+!.env.example
+!README.md
+!requirements.txt
+!pyproject.toml
+!setup.sh
+!data/.gitkeep
+!data/*/.gitkeep
+!docs/examples/
+!tests/
+!.github/workflows/
