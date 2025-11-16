@@ -181,7 +181,7 @@ crew_logs/
 langchain_cache/
 
 # LLM model files (if downloaded locally)
-models/
+models/__pycache__
 *.bin
 *.safetensors
 *.ggml
