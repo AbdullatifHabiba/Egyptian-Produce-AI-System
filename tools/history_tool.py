@@ -14,7 +14,7 @@ class HistoryTool(BaseTool):
     """Tool for managing historical produce data storage and retrieval."""
     
     name: str = "HistoryTool"
-    description: str = "Store and retrieve historical produce data, predictions, and analysis results"
+    description: str = "Store and retrieve historical produce data, predictions, and analysis results. Supported operations: save_prices, store_produce_data, get_history, save_predictions, get_predictions, save_analysis, get_analysis, save_websites, get_websites, log_scraping"
     db_path: str = Field(default="data/historical/produce_history.db", description="Database file path")
     
     def __init__(self, **kwargs):
@@ -125,17 +125,33 @@ class HistoryTool(BaseTool):
     
     def _run(self, operation: str, **kwargs) -> Dict[str, Any]:
         """
-        Execute database operations.
+        Execute database operations for Egyptian produce data management.
         
         Args:
-            operation: Type of operation (save_prices, get_history, save_predictions, etc.)
-            **kwargs: Operation-specific parameters
+            operation: Type of operation to perform:
+                - "save_prices" or "store_produce_data": Store produce price data
+                - "get_history": Retrieve product price history 
+                - "save_predictions": Store price predictions
+                - "get_predictions": Get latest predictions for a product
+                - "save_analysis": Store market analysis results
+                - "get_analysis": Retrieve recent market analysis
+                - "save_websites": Store website information
+                - "get_websites": Get active websites
+                - "log_scraping": Log scraping activity
+            **kwargs: Operation-specific parameters:
+                - data: List of produce data (for save_prices/store_produce_data)
+                - product_name: Product name (for get_history/get_predictions)
+                - days: Number of days (for get_history/get_analysis)
+                - predictions: Prediction data (for save_predictions)
+                - analysis: Analysis data (for save_analysis)
+                - websites: Website data (for save_websites)
+                - log_data: Scraping log data (for log_scraping)
             
         Returns:
-            Operation result dictionary
+            Dict with operation results or error message
         """
         try:
-            if operation == "save_prices":
+            if operation == "save_prices" or operation == "store_produce_data":
                 return self.save_produce_data(kwargs.get('data', []))
             elif operation == "get_history":
                 return self.get_product_history(kwargs.get('product_name'), kwargs.get('days', 30))
